@@ -1,0 +1,301 @@
+@charset "utf-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+img {
+  max-width: 100%;
+  vertical-align: top;
+}
+button {
+  cursor: pointer;
+}
+body {
+  background: #fff;
+  color: #333;
+}
+
+.wrap {
+  width: 100%;
+  height: 700px;
+  background: #ccc;
+  margin: 0 auto;
+}
+header {
+  width: 100%;
+  height: 100px;
+  background: #333;
+}
+header .inner {
+  width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  background: #333;
+  position: relative;
+}
+.inner h1 {
+  height: 100px;
+}
+header nav {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  z-index: 10;
+}
+header nav > ul {
+  display: flex;
+}
+header nav > ul > li > a {
+  display: block;
+  width: 150px;
+  padding: 10px 0;
+  text-align: center;
+  background: green;
+  color: #fff;
+}
+nav > ul > li:hover > a,
+nav > ul > li > a:focus,
+nav > ul > li.on > a {
+  background: #333;
+  color: #fff;
+}
+.sub {
+  display: none;
+}
+.sub > li > a {
+  display: block;
+  width: 150px;
+  padding: 10px 0;
+  text-align: center;
+  background: gray;
+  color: #fff;
+}
+.sub > li > a:hover,
+.sub > li > a:focus,
+.sub > li.on > a {
+  background: blue;
+  color: #fff;
+}
+.bg {
+  width: 100%;
+  height: 180px;
+  background: gray;
+  position: absolute;
+  top: 100px;
+  left: 0;
+  z-index: 5;
+  display: none;
+}
+.slide {
+  width: 1200px;
+  height: 300px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+.slide ul {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.slide ul li {
+  width: calc(100% / 3);
+  height: 100%;
+  position: relative;
+}
+.slide ul li a {
+  display: block;
+  height: 100%;
+}
+.slide ul li h2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: blue;
+  font-size: 40px;
+  font-weight: bold;
+  /* z-index: 10; */
+}
+.s1 {
+  background: url(../images/img1.jpg) no-repeat center/cover;
+}
+.s2 {
+  background: url(../images/img2.jpg) no-repeat center/cover;
+}
+.s3 {
+  background: url(../images/img3.jpg) no-repeat center/cover;
+}
+.contents {
+  width: 1200px;
+  height: 200px;
+  margin: 0 auto;
+  display: flex;
+}
+.contents h2 {
+  width: 120px;
+  background: green;
+  color: #fff;
+  text-align: center;
+  font-size: 18px;
+  padding: 10px 0;
+  border-radius: 10px 10px 0 0;
+}
+.notice {
+  width: 400px;
+  height: 100%;
+  background: #ddd;
+}
+.notice ul {
+  border-top: 3px solid green;
+}
+.notice li a {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 5px;
+  font-size: 15px;
+}
+/* 제목(p 태그)에 말줄임표 3세트 적용 */
+.notice li a p {
+  width: 70%; /* 💡 날짜가 들어갈 자리를 제외한 적당한 너비 지정 */
+  white-space: nowrap; /* 💡 글자가 길어져도 아래 줄로 안 내려가게 고정 */
+  overflow: hidden; /* 💡 넘치는 글자는 숨김 */
+  text-overflow: ellipsis; /* 💡 넘친 부분 끝에 ... 표시 */
+}
+/* 날짜(span 태그) 영역 고정 */
+.notice li a span {
+  width: 25%;
+  text-align: right;
+}
+.notice li a:hover {
+  background: yellow;
+  color: #333;
+}
+.gall {
+  width: 400px;
+  height: 100%;
+}
+.gall ul {
+  border-top: 3px solid green;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.gall ul li a {
+  display: block;
+  height: 100%;
+  padding: 10px 0;
+}
+.gall ul li a img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+.gall ul li a:hover {
+  opacity: 0.5;
+}
+.banner {
+  width: 400px;
+  height: 100%;
+}
+.banner a {
+  display: block;
+  height: 120px;
+  background: url(../images/banner.jpg) no-repeat center/cover;
+  text-align: center;
+  overflow: hidden;
+}
+.banner div {
+  height: 100%;
+  padding-top: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+.banner p {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px;
+}
+.banner a:hover {
+  opacity: 0.5;
+}
+footer {
+  width: 100%;
+  height: 100px;
+  background: #333;
+  color: #fff;
+}
+footer .inner {
+  width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* 1. left 박스가 남은 가로 공간을 다 차지하도록 설정 */
+footer .left {
+  flex: 1;
+  display: flex;
+  flex-direction: column; /* 메뉴와 p태그를 세로로 나열 */
+  align-items: center; /* 가로축 기준 정중앙 정렬 */
+  gap: 10px; /* 하단 메뉴와 카피라이트 사이의 간격 */
+  /* 패밀리사이트와 너무 바짝 붙지 않게 우측 패딩 살짝 (선택) */
+  padding-right: 150px;
+}
+/* 2. fmenu 자체도 가로 flex 정렬 유지 */
+.fmenu {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.fmenu li a:hover {
+  color: #ccc;
+}
+footer .left p {
+  text-align: center;
+}
+select {
+  width: 150px;
+  height: 30px;
+  padding: 0 5px;
+}
+.modal_popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  z-index: 9999;
+}
+
+.popup_inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px;
+  height: 600px;
+  padding: 20px;
+  background-color: #fff;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
